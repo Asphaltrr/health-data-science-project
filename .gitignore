@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+env/
+venv/
+
+# Python bytecode
+*.py[cod]
+*.so
+
+# Environment and tooling
+.env
+.pytest_cache/
+.coverage
+coverage.xml
+
+# VS Code
+.vscode/
